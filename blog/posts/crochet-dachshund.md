@@ -1,6 +1,7 @@
 ---
 title: Crochet Dachshund
-slug: crochet-dachshund
+slug: Learn how to stitch this lovable plush bear with easy single crochet
+  rounds and seamless assembly. Perfect for beginners and gift makers!
 date: 2026-08-06
 thumbnail: /assets/images/whatsapp-image-2026-04-08-at-19.55.36.jpeg
 category: Amigurumi
