@@ -6,79 +6,32 @@ thumbnail: /assets/images/whatsapp-image-2026-04-08-at-19.55.36.jpeg
 category: Amigurumi
 excerpt: "Free Dachshund crochet pattern tutorial with detailed step-by-step instructions for head, snout, ears, body, legs, and tail assembly."
 ---
-  🪡 Tools & Notions
-  0
-  ◆
-  ◆
-  ◆
-  ◆
-  ◆
-  ◆
-  ◆
-  ◆
-  Croche
-  t
-  hoo
-  k — 3.5 mm (E/4) or size needed for gau
-  t
-  t
-  S
-  i
-  ch marker(s)
-  Tapestry / yarn needle
-  Po
-  lyest
-  er fiberfill stu
-  ffing
-  9 mm black safe
-  t
-  y eyes × 2
-  Scissors
-  pt
-  t
-  O
-  ional: Pipe cleaners (for legs & tail stabili
-  y)
-  pt
-  O
-  ional: Small cardboard oval for body st
-  iffness
-  ge
-  Abbreviations
-  ch — chain sl st
-  — slip st
-  t
-  i
-  ch sc — single croche
-  t
-  inc — increase (2 sc in same st
-  ) dec — invisible decrease hdc — half do
-  u
-  ble croche
-  t
-  dc — do
-  u
-  ble croche
-  t st(s) — st
-  t
-  i
-  ch(es) rnd(s) — ro
-  u
-  nd(s)
-  F
-  O
-  — fast
-  en offBL
-  O
-  — back l
-  oop only FL
-  — fron
-  t l
-  oop only
-  O
-  MR — magic ring rep — repeat ( ) × N — repeat N t
-  ime
----
+
+### 🧶 Materials & Tools Needed
+
+- **Color A (Chocolate Dark Brown):** Worsted weight yarn, approx. 120 yds / 110 m (head, body, ears, tail, upper legs)
+- **Color B (Tan / Golden Brown):** Worsted weight yarn, approx. 60 yds / 55 m (muzzle, chest, paws, eyebrows, underbelly)
+- **Color C (Black):** Small amount for nose tip and facial details
+- **Crochet Hook:** 3.5 mm (E-4) ergonomic hook
+- **Safety Eyes:** 9 mm black safety eyes × 2
+- **Stuffing:** Premium hypoallergenic polyester fiberfill
+- **Notions:** Tapestry needle, stitch markers, scissors
+- **Optional:** Pipe cleaners for posable legs & tail
+
+### 📝 Abbreviations (US Terms)
+
+- `MR` = Magic Ring
+- `sc` = Single Crochet
+- `inc` = Increase (2 sc in same st)
+- `dec` = Invisible Decrease (sc 2 together)
+- `hdc` = Half Double Crochet
+- `dc` = Double Crochet
+- `st(s)` = Stitch(es)
+- `rnd(s)` = Round(s)
+- `FO` = Fasten Off
+- `BLO` = Back Loop Only
+- `FLO` = Front Loop Only
+
 ### Head
 
 * **Rnd 1:**
