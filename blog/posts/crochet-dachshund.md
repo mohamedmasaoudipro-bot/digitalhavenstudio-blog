@@ -4,66 +4,113 @@ slug: crochet-dachshund
 date: 2026-08-06
 thumbnail: /assets/images/whatsapp-image-2026-04-08-at-19.55.36.jpeg
 category: Amigurumi
-excerpt: >-
-  MATERIALS & ABBREVIATIONS
-
-  🧶 Yarn
-
-  Color A — Dark Brown (Chocolate): Worsted weight, approx. 120 yds / 110 m (body, head, ears, tail, upper legs)
-
-  Color B — Tan / Golden Brown: Worsted weight, approx. 60 yds / 55 m (muzzle, chest, paws, eyebrow markings, underbelly)
-
-  Color C — Black: Small amount (nose tip, eye accents)
-
+excerpt: |-
+  MATERIALS & A
+  BBREVIATIONS
+  ◆
+  ◆
+  ◆
+  🧶 Yarn Co
+  12
+  l
+  or A — Dark
+  Brown (Choco
+  lat
+  e): Worst
+  ed weigh
+  t, approx.
+  yds / 110 m (body, head, ears, tail, upper legs)
+  Co
+  l
+  or B — Tan / Go
+  lden Brown: Worst
+  ed weigh
+  t, approx. 60
+  yds / 55 m (muzzle, chest, paws, eyebrow markings,
+  u
+  nderbelly)
+  Co
+  l
+  or C — B
+  lack: Small amo
+  u
+  n
+  t (nose
+  t
+  ip, eye accen
+  ts)
   🪡 Tools & Notions
-
-  Crochet hook — 3.5 mm (E/4) or size needed for gauge
-
-  Stitch marker(s)
-
+  0
+  ◆
+  ◆
+  ◆
+  ◆
+  ◆
+  ◆
+  ◆
+  ◆
+  Croche
+  t
+  hoo
+  k — 3.5 mm (E/4) or size needed for gau
+  t
+  t
+  S
+  i
+  ch marker(s)
   Tapestry / yarn needle
-
-  Polyester fiberfill stuffing
-
-  9 mm black safety eyes × 2
-
+  Po
+  lyest
+  er fiberfill stu
+  ffing
+  9 mm black safe
+  t
+  y eyes × 2
   Scissors
-
-  Optional: Pipe cleaners (for legs & tail stability)
-
-  Optional: Small cardboard oval for body stiffness
-
+  pt
+  t
+  O
+  ional: Pipe cleaners (for legs & tail stabili
+  y)
+  pt
+  O
+  ional: Small cardboard oval for body st
+  iffness
+  ge
   Abbreviations
-
-  ch — chain
-
-  sl st — slip stitch
-
-  sc — single crochet
-
-  inc — increase (2 sc in same st)
-
-  dec — invisible decrease
-
-  hdc — half double crochet
-
-  dc — double crochet
-
-  st(s) — stitch(es)
-
-  rnd(s) — round(s)
-
-  FO — fasten off
-
-  BLO — back loop only
-
-  FLO — front loop only
-
-  MR — magic ring
-
-  rep — repeat
-
-  ( ) × N — repeat N times
+  ch — chain sl st
+  — slip st
+  t
+  i
+  ch sc — single croche
+  t
+  inc — increase (2 sc in same st
+  ) dec — invisible decrease hdc — half do
+  u
+  ble croche
+  t
+  dc — do
+  u
+  ble croche
+  t st(s) — st
+  t
+  i
+  ch(es) rnd(s) — ro
+  u
+  nd(s)
+  F
+  O
+  — fast
+  en offBL
+  O
+  — back l
+  oop only FL
+  — fron
+  t l
+  oop only
+  O
+  MR — magic ring rep — repeat ( ) × N — repeat N t
+  ime
 ---
 ### Head
 
