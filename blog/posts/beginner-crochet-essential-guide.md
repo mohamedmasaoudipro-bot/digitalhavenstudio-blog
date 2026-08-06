@@ -1,12 +1,13 @@
 ---
-title: "10 Essential Crochet Tips Every Beginner Needs to Know"
-slug: "beginner-crochet-essential-guide"
-date: "2026-07-28"
-thumbnail: "/assets/images/beginner-guide.png"
-category: "Beginner Tips"
-excerpt: "Struggling with uneven edges or split yarn? Here are top practical techniques to boost your stitching confidence."
-related_pattern_name: "Essential Beginner Crochet Starter Bundle (5 Easy Patterns)"
-related_pattern_url: "https://www.etsy.com/shop/DigitalHavenStudioGl"
+title: 34 Essential Crochet Tips Every Beginner Needs to Know
+slug: beginner-crochet-essential-guide
+date: 2026-07-28
+thumbnail: /assets/images/beginner-guide.png
+category: Beginner Tips
+excerpt: Struggling with uneven edges or split yarn? Here are top practical
+  techniques to boost your stitching confidence.
+related_pattern_name: Essential Beginner Crochet Starter Bundle (5 Easy Patterns)
+related_pattern_url: https://www.etsy.com/shop/DigitalHavenStudioGl
 ---
 
 Starting your crochet journey is so exciting, but it can also feel overwhelming when your edges start slanting or your yarn keeps splitting. Don't worry — every master crocheter started right where you are!
