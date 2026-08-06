@@ -1,0 +1,19 @@
+{
+  "name": "digitalhavenstudio-blog",
+  "version": "1.0.0",
+  "description": "DigitalHavenStudioGl Crochet Blog & Decap CMS Static Site",
+  "main": "assets/js/main.js",
+  "scripts": {
+    "build": "node scripts/build-posts.js",
+    "start": "python3 -m http.server 8080"
+  },
+  "keywords": [
+    "crochet",
+    "decap-cms",
+    "etsy",
+    "amigurumi",
+    "static-site"
+  ],
+  "author": "Emma Haven",
+  "license": "MIT"
+}

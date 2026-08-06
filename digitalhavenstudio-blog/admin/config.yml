@@ -1,0 +1,45 @@
+local_backend: true # Enables local testing on localhost as well as Git Gateway in production
+
+backend:
+  name: git-gateway
+  branch: main # Branch to update
+
+media_folder: "assets/images" # Folder where user uploaded images will be stored
+public_folder: "/assets/images" # The src attribute for uploaded images
+
+collections:
+  - name: "posts"
+    label: "Blog Posts"
+    folder: "blog/posts"
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    editor:
+      preview: false
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Slug", name: "slug", widget: "string" }
+      - { label: "Publish Date", name: "date", widget: "datetime", format: "YYYY-MM-DD", time_format: false }
+      - { label: "Featured Image", name: "thumbnail", widget: "image", default: "/assets/images/hero-studio.png" }
+      - { label: "Category", name: "category", widget: "select", options: ["Amigurumi", "Baby Patterns", "Beginner Tips"] }
+      - { label: "Excerpt", name: "excerpt", widget: "text" }
+      - { label: "Body Content", name: "body", widget: "markdown" }
+      - { label: "Related Pattern Name", name: "related_pattern_name", widget: "string", required: false }
+      - { label: "Related Pattern Etsy URL", name: "related_pattern_url", widget: "string", required: false }
+
+  - name: "products"
+    label: "Shop Products"
+    folder: "shop/products"
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    editor:
+      preview: false
+    fields:
+      - { label: "Product Name", name: "title", widget: "string" }
+      - { label: "Slug", name: "slug", widget: "string" }
+      - { label: "Thumbnail Image", name: "thumbnail", widget: "image", default: "/assets/images/hero-studio.png" }
+      - { label: "Short Description", name: "description", widget: "text" }
+      - { label: "Price", name: "price", widget: "string", default: "$4.99" }
+      - { label: "Category", name: "category", widget: "select", options: ["Amigurumi", "Baby Patterns", "Beginner Tips"] }
+      - { label: "Etsy Listing URL", name: "etsy_url", widget: "string", default: "https://www.etsy.com/shop/DigitalHavenStudioGl" }
