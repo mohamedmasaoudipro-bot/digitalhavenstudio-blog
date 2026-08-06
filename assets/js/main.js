@@ -143,6 +143,19 @@ function fixImgSrc(src) {
   }
 }
 
+/* Global Post URL Resolver */
+function fixPostUrl(slug) {
+  if (!slug) return '#';
+  const pathname = window.location.pathname;
+  if (pathname.includes('/blog/posts/')) {
+    return slug + '.html';
+  } else if (pathname.includes('/blog/') || pathname.endsWith('/blog')) {
+    return 'posts/' + slug + '.html';
+  } else {
+    return 'blog/posts/' + slug + '.html';
+  }
+}
+
 /* 5. Blog Listing Filtering & Search */
 function initBlogPage() {
   const postsGrid = document.getElementById('blogPostsGrid');
@@ -175,7 +188,7 @@ function initBlogPage() {
     postsGrid.innerHTML = filtered.map(post => `
       <article class="card" data-category="${post.category}">
         <div class="card-img-wrapper">
-          <a href="posts/${post.slug || post.id}.html">
+          <a href="${fixPostUrl(post.slug || post.id)}">
             <img src="${fixImgSrc(post.thumbnail)}" alt="${post.title} thumbnail image" loading="lazy">
           </a>
         </div>
@@ -186,12 +199,12 @@ function initBlogPage() {
             <span>${post.readTime}</span>
           </div>
           <h3 class="card-title">
-            <a href="posts/${post.slug || post.id}.html">${post.title}</a>
+            <a href="${fixPostUrl(post.slug || post.id)}">${post.title}</a>
           </h3>
           <p class="card-excerpt">${post.excerpt}</p>
           <div class="card-footer">
             <span style="font-size:0.8rem; color: var(--text-muted);">${post.date}</span>
-            <a href="posts/${post.slug || post.id}.html" class="btn btn-outline btn-sm">Read Pattern ➔</a>
+            <a href="${fixPostUrl(post.slug || post.id)}" class="btn btn-outline btn-sm">Read Pattern ➔</a>
           </div>
         </div>
       </article>
@@ -227,13 +240,21 @@ function initBlogPage() {
   renderPosts();
 }
 
-/* 6. Single Post Template Renderer with Related Posts */
+/* 6. Single Post Template Renderer with Related Posts & Redirect */
 function initSinglePostPage() {
   const postContainer = document.getElementById('singlePostContainer');
   if (!postContainer || !window.BLOG_POSTS) return;
 
   const urlParams = new URLSearchParams(window.location.search);
-  const postId = urlParams.get('id') || "cozy-bear-amigurumi-tutorial";
+  const postId = urlParams.get('id');
+
+  if (postId) {
+    const matched = window.BLOG_POSTS.find(p => p.id === postId || p.slug === postId);
+    if (matched) {
+      window.location.replace(`posts/${matched.slug || matched.id}.html`);
+      return;
+    }
+  }
 
   const post = window.BLOG_POSTS.find(p => p.id === postId) || window.BLOG_POSTS[0];
 

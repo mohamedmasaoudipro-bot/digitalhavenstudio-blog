@@ -470,7 +470,7 @@ window.CATEGORIES = ["All", "Amigurumi", "Baby Patterns", "Beginner Tips"];
         <article class="card" data-category="${post.category}">
           <div class="card-img-wrapper">
             <a href="posts/${post.slug}.html">
-              <img src="${post.thumbnail.replace('../', '')}" alt="${post.title} thumbnail image" loading="lazy">
+              <img src="../${post.rawThumbnail}" alt="${post.title} thumbnail image" loading="lazy">
             </a>
           </div>
           <div class="card-body">
@@ -496,6 +496,43 @@ window.CATEGORIES = ["All", "Amigurumi", "Baby Patterns", "Beginner Tips"];
       blogIndexHtml = blogIndexHtml.replace(gridRegex, `$1\n${cardsHtml}\n      $3`);
       fs.writeFileSync(BLOG_INDEX_PATH, blogIndexHtml, 'utf8');
       console.log('Updated blog/index.html static card grid.');
+    }
+  }
+
+  // Update root index.html static cards preview grid
+  const ROOT_INDEX_PATH = path.join(__dirname, '../index.html');
+  if (fs.existsSync(ROOT_INDEX_PATH)) {
+    let rootIndexHtml = fs.readFileSync(ROOT_INDEX_PATH, 'utf8');
+    const rootCardsHtml = posts.slice(0, 4).map(post => `
+            <article class="card">
+              <div class="card-img-wrapper">
+                <a href="blog/posts/${post.slug}.html">
+                  <img src="${post.rawThumbnail}" alt="${post.title} thumbnail image" loading="lazy">
+                </a>
+              </div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge ${post.categoryBadgeClass}">${post.category}</span>
+                  <span>•</span>
+                  <span>${post.readTime}</span>
+                </div>
+                <h3 class="card-title">
+                  <a href="blog/posts/${post.slug}.html">${post.title}</a>
+                </h3>
+                <p class="card-excerpt">${post.excerpt}</p>
+                <div class="card-footer">
+                  <span style="font-size:0.8rem; color: var(--text-muted);">${post.date}</span>
+                  <a href="blog/posts/${post.slug}.html" class="btn btn-outline btn-sm">Read Pattern ➔</a>
+                </div>
+              </div>
+            </article>
+    `).join('\n');
+
+    const rootGridRegex = /(<!-- Grid of 4 Blog Post Cards -->\s*<div class="grid grid-2">)([\s\S]*?)(<\/div>\s*<\/section>\s*<!-- Featured Etsy Shop Patterns Section -->)/i;
+    if (rootGridRegex.test(rootIndexHtml)) {
+      rootIndexHtml = rootIndexHtml.replace(rootGridRegex, `$1\n${rootCardsHtml}\n          $3`);
+      fs.writeFileSync(ROOT_INDEX_PATH, rootIndexHtml, 'utf8');
+      console.log('Updated root index.html static card grid.');
     }
   }
 }
