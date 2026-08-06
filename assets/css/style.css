@@ -948,3 +948,135 @@ textarea.form-control {
   transform: translateX(-50%) translateY(0);
   opacity: 1;
 }
+
+/* 15. Professional Article & Blog Body Typography System */
+.post-body-content {
+  font-family: var(--font-body);
+  color: var(--text-body);
+  font-size: 1.05rem;
+  line-height: 1.85;
+  letter-spacing: -0.01em;
+}
+
+.post-body-content h1,
+.post-body-content h2,
+.post-body-content h3,
+.post-body-content h4 {
+  color: var(--text-heading);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  margin-top: 2rem;
+  margin-bottom: 0.8rem;
+  line-height: 1.3;
+}
+
+.post-body-content h2 {
+  font-size: 1.65rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid var(--border-color-light);
+  color: var(--primary-terracotta);
+}
+
+.post-body-content h3 {
+  font-size: 1.35rem;
+  color: var(--text-heading);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.post-body-content h3::before {
+  content: "✨";
+  font-size: 1.1rem;
+}
+
+.post-body-content p {
+  margin-bottom: 1.25rem;
+  color: #332B28;
+}
+
+.post-body-content ul,
+.post-body-content ol {
+  margin-top: 0.5rem;
+  margin-bottom: 1.5rem;
+  padding-left: 1.5rem;
+}
+
+.post-body-content li {
+  margin-bottom: 0.5rem;
+  padding-left: 0.2rem;
+}
+
+.post-body-content ul li::marker {
+  color: var(--primary-terracotta);
+  font-size: 1.1em;
+}
+
+.post-body-content code {
+  background-color: #F3EFE9;
+  color: #8C3A1C;
+  font-family: SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
+  font-size: 0.88em;
+  padding: 3px 8px;
+  border-radius: 5px;
+  border: 1px solid #E4DDD3;
+  font-weight: 600;
+}
+
+.post-body-content blockquote {
+  background: #FAF6F0;
+  border-left: 4px solid var(--primary-terracotta);
+  border-radius: 0 8px 8px 0;
+  margin: 1.8rem 0;
+  padding: 1.2rem 1.5rem;
+  font-style: italic;
+  color: #4A403A;
+  font-size: 1.02rem;
+}
+
+.post-body-content blockquote p {
+  margin: 0;
+}
+
+.post-body-content img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin: 1.5rem 0;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+  border: 1px solid var(--border-color-light);
+}
+
+.post-body-content hr {
+  border: none;
+  border-top: 2px dashed var(--border-color);
+  margin: 2.2rem 0;
+}
+
+.post-body-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  font-size: 0.95rem;
+  background: var(--bg-surface);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.post-body-content th {
+  background-color: var(--primary-terracotta);
+  color: #FFFFFF;
+  font-weight: 600;
+  text-align: left;
+  padding: 10px 14px;
+}
+
+.post-body-content td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border-color-light);
+}
+
+.post-body-content tr:nth-child(even) {
+  background-color: #FAF7F3;
+}
