@@ -57,6 +57,20 @@ function markdownToHtml(md) {
   html = html.replace(/\*(.*?)\*/g, '<em>$1</em>');
   html = html.replace(/`(.*?)`/g, '<code>$1</code>');
 
+  // Convert Markdown images ![alt](url) to HTML <img>
+  html = html.replace(/!\[([^\]]*)\]\(([^)]+)\)/g, (match, alt, src) => {
+    let cleanSrc = src.trim();
+    if (!cleanSrc.startsWith('http://') && !cleanSrc.startsWith('https://')) {
+      if (cleanSrc.startsWith('/')) cleanSrc = cleanSrc.slice(1);
+      cleanSrc = cleanSrc.replace(/^(\.\.\/)+/, '');
+      cleanSrc = '../../' + cleanSrc;
+    }
+    return `<img src="${cleanSrc}" alt="${alt}" loading="lazy" style="max-width:100%; height:auto; margin:1.5rem 0; border-radius:12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);">`;
+  });
+
+  // Convert Markdown links [text](url) to HTML <a>
+  html = html.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>');
+
   // Unordered lists
   html = html.replace(/^\- (.*$)/gim, '<li>$1</li>');
   html = html.replace(/(<li>.*<\/li>)/gim, '<ul>$1</ul>');
@@ -70,7 +84,7 @@ function markdownToHtml(md) {
   const formattedParagraphs = paragraphs.map(p => {
     p = p.trim();
     if (!p) return '';
-    if (p.startsWith('<h3>') || p.startsWith('<h2>') || p.startsWith('<h1>') || p.startsWith('<ul>') || p.startsWith('<ol>') || p.startsWith('<div')) {
+    if (p.startsWith('<h3>') || p.startsWith('<h2>') || p.startsWith('<h1>') || p.startsWith('<ul>') || p.startsWith('<ol>') || p.startsWith('<div') || p.startsWith('<img')) {
       return p;
     }
     return `<p>${p}</p>`;
@@ -100,14 +114,22 @@ function formatDate(dateStr) {
   return d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
 }
 
+// Helper to normalize image paths for blog post pages (blog/posts/ -> ../../assets/images/...)
+function resolvePostImgPath(rawImg) {
+  if (!rawImg) return '../../assets/images/hero-studio.png';
+  let clean = rawImg.trim();
+  if (clean.startsWith('http://') || clean.startsWith('https://')) return clean;
+  if (clean.startsWith('/')) clean = clean.slice(1);
+  clean = clean.replace(/^(\.\.\/)+/, '');
+  return '../../' + clean;
+}
+
 // Generate single post HTML page following post-template.html structure
 function generatePostHtml(post, allPosts) {
   const badgeClass = BADGE_MAP[post.category] || 'badge-terracotta';
   const relatedPosts = allPosts.filter(p => p.id !== post.id).slice(0, 2);
 
-  let imgPath = post.thumbnail || 'assets/images/hero-studio.png';
-  if (imgPath.startsWith('/')) imgPath = imgPath.slice(1);
-  if (!imgPath.startsWith('../')) imgPath = '../../' + imgPath;
+  const imgPath = resolvePostImgPath(post.rawThumbnail);
 
   const etsyCalloutHtml = post.related_pattern_name ? `
     <div class="etsy-callout">
@@ -397,7 +419,8 @@ function buildBlogPosts() {
       date: formatDate(metadata.date),
       readTime: readTime,
       author: 'Emma Haven',
-      authorAvatar: '../assets/images/maker-portrait.png',
+      authorAvatar: '../../assets/images/maker-portrait.png',
+      rawThumbnail: cleanImg,
       thumbnail: '../' + cleanImg,
       excerpt: metadata.excerpt || '',
       featured: true,
