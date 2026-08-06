@@ -4,38 +4,10 @@ slug: crochet-dachshund
 date: 2026-08-06
 thumbnail: /assets/images/whatsapp-image-2026-04-08-at-19.55.36.jpeg
 category: Amigurumi
-excerpt: "Free Dachshund crochet pattern tutorial with detailed step-by-step instructions for head, snout, ears, body, legs, and tail assembly."
-materials_list: |
-  Dark Brown & Tan Worsted Yarn
-  3.5 mm Ergonomic Hook
-  9mm Black Safety Eyes
-  Fiberfill Stuffing & Needle
+excerpt: Free Dachshund crochet pattern tutorial with detailed step-by-step
+  instructions for head, snout, ears, body, legs, and tail assembly.
 ---
 
-### 🧶 Materials & Tools Needed
-
-- **Color A (Chocolate Dark Brown):** Worsted weight yarn, approx. 120 yds / 110 m (head, body, ears, tail, upper legs)
-- **Color B (Tan / Golden Brown):** Worsted weight yarn, approx. 60 yds / 55 m (muzzle, chest, paws, eyebrows, underbelly)
-- **Color C (Black):** Small amount for nose tip and facial details
-- **Crochet Hook:** 3.5 mm (E-4) ergonomic hook
-- **Safety Eyes:** 9 mm black safety eyes × 2
-- **Stuffing:** Premium hypoallergenic polyester fiberfill
-- **Notions:** Tapestry needle, stitch markers, scissors
-- **Optional:** Pipe cleaners for posable legs & tail
-
-### 📝 Abbreviations (US Terms)
-
-- `MR` = Magic Ring
-- `sc` = Single Crochet
-- `inc` = Increase (2 sc in same st)
-- `dec` = Invisible Decrease (sc 2 together)
-- `hdc` = Half Double Crochet
-- `dc` = Double Crochet
-- `st(s)` = Stitch(es)
-- `rnd(s)` = Round(s)
-- `FO` = Fasten Off
-- `BLO` = Back Loop Only
-- `FLO` = Front Loop Only
 
 ### Head
 
