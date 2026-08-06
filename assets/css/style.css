@@ -476,6 +476,7 @@ img {
 
 /* 7. AdSense Slot Reserved Containers */
 .ad-slot-container {
+  display: none !important; /* HIDE ALL ADS UNTIL USER RE-ENABLES */
   background-color: #F8F6F2;
   border: 1px dashed #D6CEC3;
   border-radius: var(--radius-sm);
