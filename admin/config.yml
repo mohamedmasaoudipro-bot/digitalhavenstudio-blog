@@ -24,6 +24,7 @@ collections:
       - { label: "Category", name: "category", widget: "select", options: ["Amigurumi", "Baby Patterns", "Beginner Tips"] }
       - { label: "Excerpt", name: "excerpt", widget: "text" }
       - { label: "Body Content", name: "body", widget: "markdown" }
+      - { label: "Sidebar Custom Materials (Optional)", name: "materials_list", widget: "text", required: false, hint: "List specific materials (one per line) for the sidebar card" }
       - { label: "Related Pattern Name", name: "related_pattern_name", widget: "string", required: false }
       - { label: "Related Pattern Etsy URL", name: "related_pattern_url", widget: "string", required: false }
 

@@ -5,6 +5,11 @@ date: 2026-08-06
 thumbnail: /assets/images/whatsapp-image-2026-04-08-at-19.55.36.jpeg
 category: Amigurumi
 excerpt: "Free Dachshund crochet pattern tutorial with detailed step-by-step instructions for head, snout, ears, body, legs, and tail assembly."
+materials_list: |
+  Dark Brown & Tan Worsted Yarn
+  3.5 mm Ergonomic Hook
+  9mm Black Safety Eyes
+  Fiberfill Stuffing & Needle
 ---
 
 ### 🧶 Materials & Tools Needed
