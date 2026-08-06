@@ -126,6 +126,23 @@ function initContactForm() {
   });
 }
 
+/* Global Image Path Resolver for Root vs Subfolder pages */
+function fixImgSrc(src) {
+  if (!src) return '/assets/images/hero-studio.png';
+  let clean = src.trim();
+  if (clean.startsWith('http://') || clean.startsWith('https://')) return clean;
+  clean = clean.replace(/^(\/|\.\.\/)+/, '');
+
+  const pathname = window.location.pathname;
+  if (pathname.includes('/blog/posts/')) {
+    return '../../' + clean;
+  } else if (pathname.includes('/blog/') || pathname.endsWith('/blog')) {
+    return '../' + clean;
+  } else {
+    return '/' + clean;
+  }
+}
+
 /* 5. Blog Listing Filtering & Search */
 function initBlogPage() {
   const postsGrid = document.getElementById('blogPostsGrid');
@@ -159,7 +176,7 @@ function initBlogPage() {
       <article class="card" data-category="${post.category}">
         <div class="card-img-wrapper">
           <a href="posts/${post.slug || post.id}.html">
-            <img src="${post.thumbnail.replace('../', '')}" alt="${post.title} thumbnail image" loading="lazy">
+            <img src="${fixImgSrc(post.thumbnail)}" alt="${post.title} thumbnail image" loading="lazy">
           </a>
         </div>
         <div class="card-body">
@@ -255,7 +272,7 @@ function initSinglePostPage() {
 
     <!-- Featured Image with Alt Text -->
     <div class="post-featured-image" style="margin-bottom: var(--space-lg);">
-      <img src="${post.thumbnail}" alt="${post.title} featured preview photo" style="width:100%; max-height:480px; object-fit:cover;">
+      <img src="${fixImgSrc(post.thumbnail)}" alt="${post.title} featured preview photo" style="width:100%; max-height:480px; object-fit:cover;">
     </div>
 
     <!-- Formatted Post Body Content Area -->
@@ -281,7 +298,7 @@ function initSinglePostPage() {
           <article class="card">
             <div class="card-img-wrapper">
               <a href="../blog/post-template.html?id=${rel.id}">
-                <img src="${rel.thumbnail}" alt="${rel.title} thumbnail image" loading="lazy">
+                <img src="${fixImgSrc(rel.thumbnail)}" alt="${rel.title} thumbnail image" loading="lazy">
               </a>
             </div>
             <div class="card-body">
@@ -367,7 +384,7 @@ function initShopPage() {
       <article class="card product-card" data-category="${product.category}">
         <div class="card-img-wrapper">
           <a href="${product.etsyUrl}" target="_blank" rel="noopener noreferrer">
-            <img src="${product.thumbnail}" alt="${product.title} printable PDF pattern" loading="lazy">
+            <img src="${fixImgSrc(product.thumbnail)}" alt="${product.title} printable PDF pattern" loading="lazy">
           </a>
         </div>
         <div class="card-body">
