@@ -4,41 +4,8 @@ slug: crochet-dachshund
 date: 2026-08-06
 thumbnail: /assets/images/whatsapp-image-2026-04-08-at-19.55.36.jpeg
 category: Amigurumi
-excerpt: |-
-  MATERIALS & A
-  BBREVIATIONS
-  ◆
-  ◆
-  ◆
-  🧶 Yarn Co
-  12
-  l
-  or A — Dark
-  Brown (Choco
-  lat
-  e): Worst
-  ed weigh
-  t, approx.
-  yds / 110 m (body, head, ears, tail, upper legs)
-  Co
-  l
-  or B — Tan / Go
-  lden Brown: Worst
-  ed weigh
-  t, approx. 60
-  yds / 55 m (muzzle, chest, paws, eyebrow markings,
-  u
-  nderbelly)
-  Co
-  l
-  or C — B
-  lack: Small amo
-  u
-  n
-  t (nose
-  t
-  ip, eye accen
-  ts)
+excerpt: "Free Dachshund crochet pattern tutorial with detailed step-by-step instructions for head, snout, ears, body, legs, and tail assembly."
+---
   🪡 Tools & Notions
   0
   ◆

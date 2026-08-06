@@ -15,7 +15,7 @@ const BADGE_MAP = {
   'Beginner Tips': 'badge-sage'
 };
 
-// Simple YAML frontmatter & markdown parser
+// Improved YAML frontmatter parser handling multiline block scalars (>- , |-, >, |)
 function parseMarkdownFile(filepath) {
   const content = fs.readFileSync(filepath, 'utf8');
   const frontmatterMatch = content.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/);
@@ -28,17 +28,51 @@ function parseMarkdownFile(filepath) {
   const bodyMarkdown = frontmatterMatch[2];
 
   const metadata = {};
-  yamlRaw.split('\n').forEach(line => {
+  const lines = yamlRaw.split(/\r?\n/);
+  let currentKey = null;
+  let currentValLines = [];
+
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
     const colonIdx = line.indexOf(':');
-    if (colonIdx !== -1) {
-      const key = line.slice(0, colonIdx).trim();
-      let value = line.slice(colonIdx + 1).trim();
-      if ((value.startsWith('"') && value.endsWith('"')) || (value.startsWith("'") && value.endsWith("'"))) {
-        value = value.slice(1, -1);
+
+    // Check if line starts a new key (no leading indentation)
+    if (colonIdx !== -1 && !line.startsWith(' ') && !line.startsWith('\t')) {
+      if (currentKey) {
+        let joined = currentValLines.join(' ').trim();
+        if ((joined.startsWith('"') && joined.endsWith('"')) || (joined.startsWith("'") && joined.endsWith("'"))) {
+          joined = joined.slice(1, -1);
+        }
+        metadata[currentKey] = joined;
       }
-      metadata[key] = value;
+
+      currentKey = line.slice(0, colonIdx).trim();
+      let val = line.slice(colonIdx + 1).trim();
+      if (val === '>-' || val === '|-' || val === '>' || val === '|') {
+        currentValLines = [];
+      } else {
+        currentValLines = [val];
+      }
+    } else if (currentKey && (line.startsWith(' ') || line.startsWith('\t') || line.trim() === '')) {
+      if (line.trim()) {
+        currentValLines.push(line.trim());
+      }
     }
-  });
+  }
+
+  if (currentKey) {
+    let joined = currentValLines.join(' ').trim();
+    if ((joined.startsWith('"') && joined.endsWith('"')) || (joined.startsWith("'") && joined.endsWith("'"))) {
+      joined = joined.slice(1, -1);
+    }
+    metadata[currentKey] = joined;
+  }
+
+  // Clean and fallback excerpt if empty or symbol
+  if (!metadata.excerpt || metadata.excerpt === '>-' || metadata.excerpt === '|-' || metadata.excerpt === '>' || metadata.excerpt === '|') {
+    const cleanBody = bodyMarkdown.replace(/^[#*`\s-]+/gm, '').replace(/\s+/g, ' ').trim();
+    metadata.excerpt = cleanBody.slice(0, 150) + '...';
+  }
 
   return { metadata, bodyMarkdown };
 }
