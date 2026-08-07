@@ -1,5 +1,5 @@
 ---
-title: 🐾 20 Animal Mug Hugger Coasters
+title: "🐾 20 Animal Mug Hugger Coasters "
 date: 2026-08-07
 thumbnail: /assets/images/copilot_20260626_133409.png
 category: Amigurumi
