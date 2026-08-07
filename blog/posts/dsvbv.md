@@ -9,6 +9,9 @@ excerpt: >-
   Wing Accents → Collar/Hood →
 
   Seaming & Borders. Stitch counts follow every single major row.
+related_pattern_name: 3-in-1 Fantasy Crochet Cardigan Pattern Bundle | Dragon
+  Wing, Owl Feather & Luna Moth Oversized Cardigan PDF | Graded XS to 5XL
+related_pattern_url: https://www.etsy.com/listing/4542045206/3-in-1-fantasy-crochet-cardigan-pattern?sr_prefetch=1&pf_from=shop_home&ref=shop_home_active_6&pro=1&dd=1&logging_key=12731fbc6e1893c8eabd6721b38b7113e521cb62%3A4542045206
 ---
 # Design 1: Dragon Wing Oversized Cardigan
 
