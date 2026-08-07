@@ -5,7 +5,7 @@ date: 2026-08-07
 thumbnail: /assets/images/1_hero_cover.png
 category: Amigurumi
 excerpt: P R E M I U M C R O C H E T C O L L E C T I O N
-materials_list: >-
+materials_list: >
   MATERIALS & ABBREVIATIONS Essential Setup
 
   Recommended Materials ✦
@@ -45,6 +45,18 @@ materials_list: >-
   Ch 3, sl st into 1st ch
 
   [Yo, pull up loop] ×3, yo through all
+
+
+  ## 💕 Thank You for Visiting!
+
+
+  Thank you so much for visiting and enjoying this crochet pattern! I hope you have fun creating your project and making it your own.
+
+
+  If you enjoyed this pattern, feel free to **share it with other crochet lovers** and come back for more free patterns and creative ideas.
+
+
+  Happy crocheting! 🧶💕
 related_pattern_name: 105+ Crochet Hair Accessory Patterns PDF | Scrunchies,
   Bows, Flowers, Headbands (Digital Download)
 related_pattern_url: https://www.etsy.com/listing/4547791588/105-crochet-hair-accessory-patterns-pdf?sr_prefetch=1&pf_from=shop_home&ref=shop_home_active_3&pro=1&dd=1&logging_key=65f7cf0ea667d737473020dd89d8de8371621247%3A4547791588
