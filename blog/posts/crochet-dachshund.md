@@ -1,5 +1,5 @@
 ---
-title: Crochet Dachshund
+title: 🐾 Dachshund Crochet Pattern
 slug: crochet-dachshund
 date: 2026-08-06
 thumbnail: /assets/images/whatsapp-image-2026-04-08-at-19.55.36.jpeg
@@ -7,402 +7,217 @@ category: Amigurumi
 excerpt: Free Dachshund crochet pattern tutorial with detailed step-by-step
   instructions for head, snout, ears, body, legs, and tail assembly.
 ---
+# Dachshund Crochet Pattern
 
+## Head
 
-### Head
+**Rnd 1:** MR, 6 sc in ring. **(6)**
+**Rnd 2:** Inc in each st around. **(12)**
+**Rnd 3:** (Sc 1, inc) × 6. **(18)**
+**Rnd 4:** (Sc 2, inc) × 6. **(24)**
+**Rnd 5:** (Sc 3, inc) × 6. **(30)**
+**Rnd 6:** (Sc 4, inc) × 6. **(36)**
+**Rnd 7:** (Sc 5, inc) × 6. **(42)**
+**Rnds 8–16:** Sc in each st around for 9 rounds. **(42)**
+**Rnd 17:** (Sc 5, dec) × 6. **(36)**
+**Rnd 18:** (Sc 4, dec) × 6. **(30)**
+**Rnd 19:** (Sc 3, dec) × 6. **(24)**
 
-* **Rnd 1:**
+*Insert safety eyes between Rnds 12–13, approximately 8 stitches apart.*
 
-   MR, 6 sc in ring 
+**Rnd 20:** (Sc 2, dec) × 6. **(18)**
+*Stuff the head firmly.*
 
-  **(6)**
-* **Rnd 2:**
+**Rnd 21:** (Sc 1, dec) × 6. **(12)**
+**Rnd 22:** Dec × 6, sl st, FO. **(6)**
 
-   Inc in each st around 
+Leave a long tail for sewing.
 
-  **(12)**
-* **Rnd 3:**
+## Muzzle / Snout
 
-   (sc 1, inc) × 6 
+**Rnd 1:** Ch 5. Starting in the 2nd ch from hook, sc 3, 3 sc in the last ch, rotate, sc 2, inc. **(10)**
+**Rnd 2:** Inc, sc 2, inc × 3, sc 2, inc × 2. **(16)**
+**Rnd 3:** Sc 1, inc, sc 3, (sc 1, inc) × 3, sc 3, (sc 1, inc) × 2. **(22)**
+**Rnds 4–6:** Sc in each st around for 3 rounds. **(22)**
+**Rnd 7:** Sl st, FO.
 
-  **(18)**
-* **Rnd 4:**
+Leave a long tail for sewing.
 
-   (sc 2, inc) × 6 
+**Tip:** Stuff the muzzle lightly to maintain the Dachshund's long, sleek shape.
 
-  **(24)**
-* **Rnd 5:**
+## Nose
 
-   (sc 3, inc) × 6 
+**Rnd 1:** MR, 5 sc in ring. **(5)**
+**Rnd 2:** Inc in each st around. **(10)**
+**Rnd 3:** Sl st, FO. **(10)**
 
-  **(30)**
-* **Rnd 6:**
+Leave a tail for sewing.
 
-   (sc 4, inc) × 6 
+## Ears — Make 2
 
-  **(36)**
-* **Rnd 7:**
+**Rnd 1:** MR, 6 sc in ring. **(6)**
+**Rnd 2:** Inc in each st around. **(12)**
+**Rnd 3:** (Sc 1, inc) × 6. **(18)**
+**Rnd 4:** (Sc 2, inc) × 6. **(24)**
+**Rnds 5–10:** Sc in each st around for 6 rounds. **(24)**
+**Rnd 11:** (Sc 2, dec) × 6. **(18)**
+**Rnd 12:** Sl st, FO.
 
-   (sc 5, inc) × 6 
+Do not stuff. Flatten the ear and leave a long tail for sewing.
 
-  **(42)**
-* **Rnds 8–16:**
+## Eyebrow Markings — Make 2
 
-   sc in each st around (9 rounds) 
+**Rnd 1:** MR, 5 sc in ring. **(5)**
+**Rnd 2:** Inc in each st around. **(10)**
+**Rnd 3:** Sl st, FO. **(10)**
 
-  **(42)**
-* **Rnd 17:**
+Leave a tail for sewing. Flatten each piece into an oval.
 
-   (sc 5, dec) × 6 
+# Body
 
-  **(36)**
-* **Rnd 18:**
+**Rnd 1:** With Color A, MR, 6 sc in ring. **(6)**
+**Rnd 2:** Inc in each st around. **(12)**
+**Rnd 3:** (Sc 1, inc) × 6. **(18)**
+**Rnd 4:** (Sc 2, inc) × 6. **(24)**
+**Rnd 5:** (Sc 3, inc) × 6. **(30)**
+**Rnd 6:** (Sc 4, inc) × 6. **(36)**
+**Rnds 7–13:** Sc in each st around with Color A for 7 rounds. **(36)**
+**Rnds 14–28:** Sc 12 in Color A, sc 12 in Color B, sc 12 in Color A for 15 rounds. **(36)**
 
-   (sc 4, dec) × 6 
+*This creates the elongated body and tan underbelly.*
 
-  **(30)**
-* **Rnd 19:**
+**Rnds 29–32:** Sc in each st around with Color A for 4 rounds. **(36)**
+**Rnd 33:** (Sc 4, dec) × 6. **(30)**
+**Rnd 34:** (Sc 3, dec) × 6. **(24)**
+**Rnd 35:** (Sc 2, dec) × 6. **(18)**
 
-   (sc 3, dec) × 6 — Insert safety eyes between Rnds 12–13 
+*Stuff the body very firmly to maintain the signature Dachshund shape.*
 
-  **(24)**
-* **Rnd 20:**
+**Rnd 36:** (Sc 1, dec) × 6. **(12)**
+**Rnd 37:** Dec × 6, sl st, FO. **(6)**
 
-   (sc 2, dec) × 6 — Stuff head firmly 
+Leave a long tail for sewing.
 
-  **(18)**
-* **Rnd 21:**
+## Front Legs — Make 2
 
-   (sc 1, dec) × 6 
+**Rnd 1:** With Color B, MR, 6 sc in ring. **(6)**
+**Rnd 2:** Inc in each st around. **(12)**
+**Rnds 3–4:** Sc in each st around for 2 rounds. **(12)**
+**Rnd 5:** (Sc 1, dec) × 4. **(8)**
+**Rnd 6:** Switch to Color A. Sc in each st around. **(8)**
+**Rnds 7–12:** Sc in each st around with Color A for 6 rounds. **(8)**
+**Rnd 13:** Sl st, FO.
 
-  **(12)**
-* **Rnd 22:**
+Stuff the paw area firmly and the upper leg lightly. Leave a long tail for sewing.
 
-   Dec × 6, sl st, FO. Leave long tail for sewing. 
+## Back Legs — Make 2
 
-  **(6)**
+**Rnd 1:** With Color B, MR, 6 sc in ring. **(6)**
+**Rnd 2:** Inc in each st around. **(12)**
+**Rnds 3–4:** Sc in each st around for 2 rounds. **(12)**
+**Rnd 5:** (Sc 1, dec) × 4. **(8)**
+**Rnd 6:** Switch to Color A. Sc in each st around. **(8)**
+**Rnds 7–10:** Sc in each st around for 4 rounds. **(8)**
+**Rnd 11:** (Sc 1, inc) × 4. **(12)**
 
-### Muzzle / Snout
+*This creates the thigh shaping.*
 
-* **Rnd 1:**
+**Rnds 12–14:** Sc in each st around for 3 rounds. **(12)**
+**Rnd 15:** (Sc 1, dec) × 4. **(8)**
+**Rnd 16:** Sl st, FO.
 
-   Ch 5, starting in 2nd ch from hook: sc 3, 3 sc in last ch, rotate — sc 2, inc 
+Stuff firmly and leave a long tail for sewing.
 
-  **(10)**
-* **Rnd 2:**
+# Tail
 
-   Inc, sc 2, inc × 3, sc 2, inc × 2 
+**Rnd 1:** MR, 4 sc in ring. **(4)**
+**Rnds 2–3:** Sc in each st around for 2 rounds. **(4)**
+**Rnd 4:** (Sc 1, inc) × 2. **(6)**
+**Rnds 5–9:** Sc in each st around for 5 rounds. **(6)**
+**Rnd 10:** (Sc 2, inc) × 2. **(8)**
+**Rnds 11–14:** Sc in each st around for 4 rounds. **(8)**
+**Rnd 15:** (Sc 2, dec) × 2. **(6)**
+**Rnd 16:** Sl st, FO.
 
-  **(16)**
-* **Rnd 3:**
+Stuff lightly at the base only. Leave a long tail for sewing.
 
-   sc 1, inc, sc 3, (sc 1, inc) × 3, sc 3, (sc 1, inc) × 2 
+# Chest Patch
 
-  **(22)**
-* **Rnds 4–6:**
+**Rnd 1:** Ch 5. Starting in the 2nd ch from hook, sc 3, 3 sc in the last ch, rotate, sc 2, inc. **(10)**
+**Rnd 2:** Inc, sc 2, inc × 3, sc 2, inc × 2. **(16)**
+**Rnd 3:** Sl st, FO. **(16)**
 
-   sc in each st around (3 rounds) 
+Leave a tail for sewing. Flatten into an oval shape.
 
-  **(22)**
-* **Rnd 7:**
+# 🎨 Color Guide
 
-   sl st, FO. Leave long tail for sewing.
+**Color A — Dark Brown**
+Used for the main head, body, legs, and tail.
 
-### Nose
+**Color B — Tan**
+Used for the muzzle, paws, eyebrow markings, and the underbelly section of the body.
 
-* **Rnd 1:**
+**Color C — Black**
+Used for the nose and embroidered mouth line.
 
-   MR, 5 sc in ring 
+### Dachshund Features
 
-  **(5)**
-* **Rnd 2:**
+* **Head:** Elongated to capture the Dachshund's distinctive long face.
+* **Eyes:** Insert between Rnds 12–13, approximately 8 stitches apart.
+* **Muzzle:** Long and narrow; stuff lightly to keep the shape sleek.
+* **Ears:** Large, floppy, and rounded. Flatten before sewing.
+* **Eyebrows:** Small tan ovals positioned directly above the eyes.
+* **Body:** Long and low, with Color B worked across the underbelly from Rnds 14–28.
+* **Front Legs:** Short and sturdy, with tan paws and brown upper legs.
+* **Back Legs:** Slightly thicker through the thigh for a natural stance.
+* **Tail:** Medium-length and gently tapered.
 
-   Inc in each st around 
+# ✨ Assembly
 
-  **(10)**
-* **Rnd 3:**
+### 1. Muzzle & Nose
 
-   sl st, FO. Leave tail for sewing. 
+Sew the nose to the tip of the muzzle. Then sew the muzzle to the front of the head, centered between Rnds 13–18. Add a small amount of stuffing before closing to keep the muzzle sleek and elongated.
 
-  **(10)**
+### 2. Eyes & Eyebrows
 
-### Ears (Make 2)
+If the safety eyes have not already been inserted, place them between Rnds 12–13, approximately 8 stitches apart. Secure them with washers inside the head. Sew the tan eyebrow markings directly above the eyes.
 
-* **Rnd 1:**
+### 3. Ears
 
-   MR, 6 sc in ring 
+Flatten each ear and fold it slightly at the top to create a natural droop. Sew the ears to the sides of the head between Rnds 5–8, angling them slightly backward and outward. Pin them in place first to check the positioning.
 
-  **(6)**
-* **Rnd 2:**
+### 4. Head to Body
 
-   Inc in each st around 
+Sew the head to the narrow end of the body, at the Rnd 1 side. Angle the head slightly upward and add extra stuffing around the neck junction for stability.
 
-  **(12)**
-* **Rnd 3:**
+### 5. Chest Patch
 
-   (sc 1, inc) × 6 
+Sew the tan chest patch to the front of the body, just below the neck junction. Center it along the underbelly color-change line.
 
-  **(18)**
-* **Rnd 4:**
+### 6. Front Legs
 
-   (sc 2, inc) × 6 
+Sew the front legs to the underside of the body between Rnds 8–11, close to the front. Position them straight downward so the Dachshund can stand properly.
 
-  **(24)**
-* **Rnds 5–10:**
+### 7. Back Legs
 
-   sc in each st around (6 rounds) 
+Sew the back legs to the underside of the body between Rnds 29–32. Angle the thigh section slightly outward for a natural stance.
 
-  **(24)**
-* **Rnd 11:**
+### 8. Tail
 
-   (sc 2, dec) × 6 
+Sew the wider end of the tail to the back of the body between Rnds 33–35. Curve the tail gently upward if using a pipe cleaner.
 
-  **(18)**
-* **Rnd 12:**
+### 9. Finishing
 
-   sl st, FO. Do not stuff. Flatten and leave long tail for sewing.
+Weave in all loose ends. Using Color C and a tapestry needle, embroider a small mouth line extending downward from the nose.
 
-### Eyebrow Markings (Make 2)
+# 💡 Pro Finishing Tips
 
-* **Rnd 1:**
-
-   MR, 5 sc in ring 
-
-  **(5)**
-* **Rnd 2:**
-
-   Inc in each st around 
-
-  **(10)**
-* **Rnd 3:**
-
-   sl st, FO. Leave tail for sewing. Flatten into ovals.
+* Use pins to test the placement of every piece before sewing permanently.
+* For nearly invisible seams, use a mattress stitch with matching yarn.
+* Stuff the body firmly and evenly to achieve the Dachshund's signature elongated shape.
+* If the Dachshund does not stand properly, add a small amount of weight to the paws or gently flatten the belly.
+* For extra realism, combine two shades of brown and blend them gradually at the color transitions.
+* A pipe cleaner can be inserted into the tail to create a gentle upward curve.
+* For a fuzzy coat effect, gently brush the finished piece with a pet slicker brush.
 
 © DigitalHavenStudioGl — All Rights Reserved — For Personal Use Only
-
-### Body
-
-* **Rnd 1:**
-
-   With Color A: MR, 6 sc in ring 
-
-  **(6)**
-* **Rnd 2:**
-
-   Inc in each st around 
-
-  **(12)**
-* **Rnd 3:**
-
-   (sc 1, inc) × 6 
-
-  **(18)**
-* **Rnd 4:**
-
-   (sc 2, inc) × 6 
-
-  **(24)**
-* **Rnd 5:**
-
-   (sc 3, inc) × 6 
-
-  **(30)**
-* **Rnd 6:**
-
-   (sc 4, inc) × 6 
-
-  **(36)**
-* **Rnds 7–13:**
-
-   sc in each st around in Color A (7 rounds) 
-
-  **(36)**
-* **Rnds 14–28:**
-
-   sc 12 Color A, sc 12 Color B, sc 12 Color A (15 rounds — elongated body) 
-
-  **(36)**
-* **Rnds 29–32:**
-
-   sc in each st around in Color A (4 rounds) 
-
-  **(36)**
-* **Rnd 33:**
-
-   (sc 4, dec) × 6 
-
-  **(30)**
-* **Rnd 34:**
-
-   (sc 3, dec) × 6 
-
-  **(24)**
-* **Rnd 35:**
-
-   (sc 2, dec) × 6 — Stuff body very firmly 
-
-  **(18)**
-* **Rnd 36:**
-
-   (sc 1, dec) × 6 
-
-  **(12)**
-* **Rnd 37:**
-
-   Dec × 6, sl st, FO. Leave long tail. 
-
-  **(6)**
-
-### Front Legs (Make 2)
-
-* **Rnd 1:**
-
-   With Color B: MR, 6 sc in ring 
-
-  **(6)**
-* **Rnd 2:**
-
-   Inc in each st around 
-
-  **(12)**
-* **Rnds 3–4:**
-
-   sc in each st around (2 rounds) 
-
-  **(12)**
-* **Rnd 5:**
-
-   (sc 1, dec) × 4 
-
-  **(8)**
-* **Rnd 6:**
-
-   Switch to Color A. sc in each st around 
-
-  **(8)**
-* **Rnds 7–12:**
-
-   sc in each st around in Color A (6 rounds) 
-
-  **(8)**
-* **Rnd 13:**
-
-   sl st, FO. Stuff paw area firmly, upper leg lightly. Leave long tail for sewing.
-
-### Back Legs (Make 2)
-
-* **Rnd 1:**
-
-   With Color B: MR, 6 sc in ring 
-
-  **(6)**
-* **Rnd 2:**
-
-   Inc in each st around 
-
-  **(12)**
-* **Rnds 3–4:**
-
-   sc in each st around (2 rounds) 
-
-  **(12)**
-* **Rnd 5:**
-
-   (sc 1, dec) × 4 
-
-  **(8)**
-* **Rnd 6:**
-
-   Switch to Color A. sc in each st around 
-
-  **(8)**
-* **Rnds 7–10:**
-
-   sc in each st around (4 rounds) 
-
-  **(8)**
-* **Rnd 11:**
-
-   (sc 1, inc) × 4 — thigh shaping 
-
-  **(12)**
-* **Rnds 12–14:**
-
-   sc in each st around (3 rounds) 
-
-  **(12)**
-* **Rnd 15:**
-
-   (sc 1, dec) × 4 
-
-  **(8)**
-* **Rnd 16:**
-
-   sl st, FO. Stuff firmly. Leave long tail for sewing.
-
-© DigitalHavenStudioGl — All Rights Reserved — For Personal Use Only
-
-### Tail
-
-* **Rnd 1:**
-
-   MR, 4 sc in ring 
-
-  **(4)**
-* **Rnds 2–3:**
-
-   sc in each st around (2 rounds) 
-
-  **(4)**
-* **Rnd 4:**
-
-   (sc 1, inc) × 2 
-
-  **(6)**
-* **Rnds 5–9:**
-
-   sc in each st around (5 rounds) 
-
-  **(6)**
-* **Rnd 10:**
-
-   (sc 2, inc) × 2 
-
-  **(8)**
-* **Rnds 11–14:**
-
-   sc in each st around (4 rounds) 
-
-  **(8)**
-* **Rnd 15:**
-
-   (sc 2, dec) × 2 
-
-  **(6)**
-* **Rnd 16:**
-
-   sl st, FO. Stuff lightly at base only. Leave long tail for sewing.
-
-### Chest Patch
-
-* **Rnd 1:**
-
-   Ch 5, starting in 2nd ch from hook: sc 3, 3 sc in last ch, rotate — sc 2, inc 
-
-  **(10)**
-* **Rnd 2:**
-
-   Inc, sc 2, inc × 3, sc 2, inc × 2 
-
-  **(16)**
-* **Rnd 3:**
-
-   sl st, FO. Leave tail for sewing. Flatten into an oval shape.
-
-• Use pins to test all placement before sewing permanently.
-• For invisible seams, use a mattress stitch with matching yarn color.
-• The body is the star — stuff it firmly and evenly for the signature sausage shape.
-• If the Dachshund won't stand, add small weighted pellets in the paws or flatten the belly slightly.
-• For extra realism, use two shades of brown and blend them at the transition points.
-
-Color A — Dark BrownThe head is elongated to capture the Dachshund's distinctive long face. Insert safety eyes between Rnds 12–13, approx. 8 sts apart.Color B — TanThe Dachshund snout is long and narrow. Stuff lightly to keep it sleek.Color C — BlackColor A — Dark BrownDachshund ears are large, floppy, and rounded. Work flat in rows.Color B — TanSmall tan patches sewn above the eyes for the classic Dachshund markings.3Color A — Dark Brown + Color B — Tan (underbelly)The body is the Dachshund's defining feature — long and low. Work from the neck down. Use Color B for the underbelly section on Rnds 14–28. Stuff very firmly to maintain the elongated sausage shape.Color A — Dark Brown + Color B — Tan (paws)Dachshund front legs are short and sturdy. Start with tan paws, then switch to brown. Optional: insert pipe cleaner for posability.Color A — Dark Brown + Color B — Tan (paws)Back legs are slightly thicker through the thigh. Start with tan paws.4Color A — Dark BrownThe Dachshund tail is medium-length and gently tapered. Insert a pipe cleaner for a slight upward curve.Color B — TanA small oval patch sewn to the front chest area for the classic two-tone look.✨ASSEMBLY1**Muzzle & Nose:** Sew the nose to the tip of the muzzle. Then sew the muzzle to the front of the head, centered between Rnds 13–18. Stuff muzzle lightly before closing to keep it sleek and elongated.2**Eyes & Eyebrows:** If not already inserted, place safety eyes between Rnds 12–13, approximately 8 stitches apart. Secure with washers inside. Sew the tan eyebrow markings directly above each eye.3**Ears:** Flatten each ear and fold slightly at the top for a natural droop. Sew ears to the sides of the head at Rnds 5–8, angled slightly backward and outward. Pin first to test placement.4**Head to Body:** Sew the head to the narrow end (Rnd 1 side) of the body. Angle the head slightly upward. Add extra stuffing at the neck junction for stability.5**Chest Patch:** Sew the tan chest patch to the front of the body below the neck junction, centered on the underbelly color change line.6**Front Legs:** Sew front legs to the underside of the body at Rnds 8–11, close to the front. Position them straight down so the Dachshund can stand.7**Back Legs:** Sew back legs to the underside of the body at Rnds 29–32. Position so the thigh section angles slightly outward for a natural stance.8**Tail:** Sew the wide end of the tail to the back of the body at Rnds 33–35. Curve the tail gently upward using the pipe cleaner.9**Finishing:** Weave in all ends. Use a tapestry needle to embroider a small mouth line with Color C from the nose downward. Optional: gently brush the finished piece with a pet slicker brush for a fuzzy coat texture.💡 Pro Finishing Tips
