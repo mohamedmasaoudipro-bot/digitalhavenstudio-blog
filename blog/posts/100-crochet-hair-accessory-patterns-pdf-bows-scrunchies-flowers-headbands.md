@@ -47,7 +47,7 @@ materials_list: >
   [Yo, pull up loop] ×3, yo through all
 
 
-  ## 💕 Thank You for Visiting!
+  ## 💕 Thank You for Visiting! 
 
 
   Thank you so much for visiting and enjoying this crochet pattern! I hope you have fun creating your project and making it your own.
