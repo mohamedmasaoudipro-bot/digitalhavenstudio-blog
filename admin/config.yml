@@ -1,35 +1,39 @@
-local_backend: true # Enables local testing on localhost as well as Git Gateway in production
+# NOTE: Netlify Identity and Git Gateway must be enabled manually in the Netlify dashboard for this to work.
+# 1. In Netlify Dashboard: Go to Site settings > Identity > Enable Identity.
+# 2. In Netlify Dashboard: Go to Site settings > Identity > Services > Enable Git Gateway.
+
+local_backend: true # Enables local testing via decap-server on localhost as well as Git Gateway in production
 
 backend:
   name: git-gateway
   branch: main # Branch to update
 
-media_folder: "assets/images" # Folder where user uploaded images will be stored
-public_folder: "/assets/images" # The src attribute for uploaded images
+media_folder: "assets/images/uploads" # Folder where user uploaded images will be stored
+public_folder: "/assets/images/uploads" # The src attribute for uploaded images
 
 collections:
   - name: "posts"
-    label: "Blog Posts"
+    label: "Blog posts"
     folder: "blog/posts"
     create: true
     delete: true
-    slug: "{{title}}"
+    slug: "{{slug}}"
     editor:
       preview: false
     fields:
       - { label: "Title", name: "title", widget: "string" }
-      - { label: "URL Slug (Optional)", name: "slug", widget: "string", required: false, hint: "Leave blank to generate automatically from title" }
-      - { label: "Publish Date", name: "date", widget: "datetime", format: "YYYY-MM-DD", time_format: false }
+      - { label: "Slug", name: "slug", widget: "string", hint: "URL slug for the post" }
       - { label: "Featured Image", name: "thumbnail", widget: "image", default: "/assets/images/hero-studio.png" }
       - { label: "Category", name: "category", widget: "select", options: ["Amigurumi", "Baby Patterns", "Beginner Tips"] }
+      - { label: "Publish Date", name: "date", widget: "datetime", format: "YYYY-MM-DD", time_format: false }
       - { label: "Excerpt", name: "excerpt", widget: "text" }
       - { label: "Body Content", name: "body", widget: "markdown" }
-      - { label: "Sidebar Custom Materials (Optional)", name: "materials_list", widget: "text", required: false, hint: "List specific materials (one per line) for the sidebar card" }
       - { label: "Related Pattern Name", name: "related_pattern_name", widget: "string", required: false }
       - { label: "Related Pattern Etsy URL", name: "related_pattern_url", widget: "string", required: false }
+      - { label: "Sidebar Custom Materials (Optional)", name: "materials_list", widget: "text", required: false, hint: "List specific materials (one per line) for the sidebar card" }
 
   - name: "products"
-    label: "Shop Products"
+    label: "Shop products"
     folder: "shop/products"
     create: true
     delete: true
@@ -40,7 +44,7 @@ collections:
       - { label: "Product Name", name: "title", widget: "string" }
       - { label: "Slug", name: "slug", widget: "string" }
       - { label: "Thumbnail Image", name: "thumbnail", widget: "image", default: "/assets/images/hero-studio.png" }
-      - { label: "Short Description", name: "description", widget: "text" }
+      - { label: "Description", name: "description", widget: "text" }
       - { label: "Price", name: "price", widget: "string", default: "$4.99" }
       - { label: "Category", name: "category", widget: "select", options: ["Amigurumi", "Baby Patterns", "Beginner Tips"] }
       - { label: "Etsy Listing URL", name: "etsy_url", widget: "string", default: "https://www.etsy.com/shop/DigitalHavenStudioGl" }

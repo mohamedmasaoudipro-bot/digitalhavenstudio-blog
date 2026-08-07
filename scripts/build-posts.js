@@ -81,6 +81,10 @@ function parseMarkdownFile(filepath) {
 function markdownToHtml(md) {
   let html = md.trim();
 
+  // Normalize multi-line pattern round items before parsing
+  html = html.replace(/[*|-]\s*\*\*Rnds?\s*([^:]+):\*\*\s*[\r\n]+\s*([^\r\n]+)\s*[\r\n]+\s*\*\*?\(([0-9]+)\)\*\*?/gi, '- **Rnd $1:** $2 **($3)**');
+  html = html.replace(/[*|-]\s*\*\*Rnds?\s*([^:]+):\*\*\s*[\r\n]+\s*([^\r\n]+)/gi, '- **Rnd $1:** $2');
+
   // Headings
   html = html.replace(/^### (.*$)/gim, '<h3>$1</h3>');
   html = html.replace(/^## (.*$)/gim, '<h2>$1</h2>');
@@ -105,13 +109,28 @@ function markdownToHtml(md) {
   // Convert Markdown links [text](url) to HTML <a>
   html = html.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>');
 
-  // Unordered lists
-  html = html.replace(/^\- (.*$)/gim, '<li>$1</li>');
-  html = html.replace(/(<li>.*<\/li>)/gim, '<ul>$1</ul>');
-  html = html.replace(/<\/ul>\s*<ul>/g, '');
+  // Stitch count badges formatting: <strong>(12)</strong> or (12) -> <span class="stitch-count-badge">12 sts</span>
+  html = html.replace(/<strong>\(([0-9]+)\)<\/strong>/g, '<span class="stitch-count-badge">$1 sts</span>');
+  html = html.replace(/\(([0-9]+)\)/g, '<span class="stitch-count-badge">$1 sts</span>');
+  html = html.replace(/<strong>([0-9]+)\s*sts?<\/strong>/gi, '<span class="stitch-count-badge">$1 sts</span>');
 
-  // Ordered lists
-  html = html.replace(/^\d+\. (.*$)/gim, '<li>$1</li>');
+  // Unordered/Ordered lists with pattern round detection
+  html = html.replace(/^\- (.*$)/gim, (match, content) => {
+    if (content.includes('Rnd') || content.includes('Rnds') || content.includes('Row') || content.includes('Round')) {
+      return `<li class="pattern-round-item"><div class="pattern-checkbox"></div><div class="pattern-round-text">${content}</div></li>`;
+    }
+    return `<li>${content}</li>`;
+  });
+
+  html = html.replace(/^\d+\. (.*$)/gim, (match, content) => {
+    if (content.includes('Rnd') || content.includes('Rnds') || content.includes('Row') || content.includes('Round')) {
+      return `<li class="pattern-round-item"><div class="pattern-checkbox"></div><div class="pattern-round-text">${content}</div></li>`;
+    }
+    return `<li>${content}</li>`;
+  });
+
+  html = html.replace(/(<li.*<\/li>)/gim, '<ul>$1</ul>');
+  html = html.replace(/<\/ul>\s*<ul>/g, '');
 
   // Paragraphs
   const paragraphs = html.split(/\n\s*\n/);
@@ -140,6 +159,7 @@ function markdownToHtml(md) {
   return resultHtml;
 }
 
+
 // Format date string
 function formatDate(dateStr) {
   if (!dateStr) return 'August 2026';
@@ -148,20 +168,36 @@ function formatDate(dateStr) {
   return d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
 }
 
-// Helper to normalize image paths for blog post pages (blog/posts/ -> ../../assets/images/...)
-function resolvePostImgPath(rawImg) {
-  if (!rawImg) return '../../assets/images/hero-studio.png';
+// Global image path normalizer
+function normalizeImgPath(rawImg) {
+  if (!rawImg) return 'assets/images/hero-studio.png';
   let clean = rawImg.trim();
   if (clean.startsWith('http://') || clean.startsWith('https://')) return clean;
-  if (clean.startsWith('/')) clean = clean.slice(1);
-  clean = clean.replace(/^(\.\.\/)+/, '');
+
+  clean = clean.replace(/^(\/|\.\.\/)+/, '');
+
+  if (!clean.startsWith('assets/images/')) {
+    if (clean.startsWith('uploads/')) {
+      clean = 'assets/images/' + clean;
+    } else {
+      clean = 'assets/images/uploads/' + clean;
+    }
+  }
+
+  return clean;
+}
+
+// Helper to normalize image paths for blog post pages (blog/posts/ -> ../../assets/images/...)
+function resolvePostImgPath(rawImg) {
+  const clean = normalizeImgPath(rawImg);
+  if (clean.startsWith('http://') || clean.startsWith('https://')) return clean;
   return '../../' + clean;
 }
 
 // Generate single post HTML page following post-template.html structure
 function generatePostHtml(post, allPosts) {
   const badgeClass = BADGE_MAP[post.category] || 'badge-terracotta';
-  const relatedPosts = allPosts.filter(p => p.id !== post.id).slice(0, 2);
+  const relatedPosts = allPosts.filter(p => p.id !== post.id).sort(() => Math.random() - 0.5).slice(0, 2);
 
   const imgPath = resolvePostImgPath(post.rawThumbnail);
 
@@ -283,6 +319,41 @@ function generatePostHtml(post, allPosts) {
 
           <div class="post-featured-image" style="margin-bottom: var(--space-lg);">
             <img src="${imgPath}" alt="${post.title} preview" style="width:100%; max-height:480px; object-fit:cover;">
+          </div>
+
+          <!-- Pattern Quick Info Banner -->
+          <div class="pattern-quick-info">
+            <div class="pattern-info-item">
+              <span class="pattern-info-label">Skill Level</span>
+              <span class="pattern-info-value">Easy / Beginner</span>
+            </div>
+            <div class="pattern-info-item">
+              <span class="pattern-info-label">Hook Size</span>
+              <span class="pattern-info-value">3.5 mm (E-4)</span>
+            </div>
+            <div class="pattern-info-item">
+              <span class="pattern-info-label">Yarn Weight</span>
+              <span class="pattern-info-value">Worsted (Weight 4)</span>
+            </div>
+            <div class="pattern-info-item">
+              <span class="pattern-info-label">Est. Time</span>
+              <span class="pattern-info-value">2 – 3 Hours</span>
+            </div>
+          </div>
+
+          <!-- Pattern Reading Utility & Progress Toolbar -->
+          <div class="pattern-toolbar">
+            <div class="pattern-toolbar-group">
+              <button class="btn-pattern-action" id="btnPrintPattern">🖨️ Print Pattern</button>
+              <button class="btn-pattern-action" id="btnFontSmaller" title="Decrease font size">A-</button>
+              <button class="btn-pattern-action" id="btnFontLarger" title="Increase font size">A+</button>
+            </div>
+            <div class="pattern-progress-bar-wrapper">
+              <div class="pattern-progress-track">
+                <div class="pattern-progress-fill"></div>
+              </div>
+              <span class="pattern-progress-text">0 of 0 rounds completed</span>
+            </div>
           </div>
 
           <div class="post-body-content" style="font-size: 1.05rem; line-height: 1.8;">
@@ -469,8 +540,7 @@ function buildBlogPosts() {
     const wordCount = bodyMarkdown.split(/\s+/).length;
     const readTime = `${Math.max(1, Math.ceil(wordCount / 180))} min read`;
 
-    let cleanImg = metadata.thumbnail || 'assets/images/hero-studio.png';
-    if (cleanImg.startsWith('/')) cleanImg = cleanImg.slice(1);
+    const cleanImg = normalizeImgPath(metadata.thumbnail);
 
     const postObj = {
       id: slug,
@@ -613,8 +683,7 @@ function buildShopProducts() {
     const { metadata } = parseMarkdownFile(filepath);
 
     const slug = metadata.slug || file.replace(/\.md$/, '');
-    let cleanImg = metadata.thumbnail || 'assets/images/hero-studio.png';
-    if (cleanImg.startsWith('/')) cleanImg = cleanImg.slice(1);
+    const cleanImg = normalizeImgPath(metadata.thumbnail);
 
     const productObj = {
       id: slug,

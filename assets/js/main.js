@@ -11,6 +11,8 @@ document.addEventListener('DOMContentLoaded', () => {
   initBlogPage();
   initSinglePostPage();
   initShopPage();
+  initPatternTracker();
+  initRandomRelatedPosts();
 });
 
 /* 1. Mobile Navigation & Header Scroll */
@@ -128,10 +130,19 @@ function initContactForm() {
 
 /* Global Image Path Resolver for Root vs Subfolder pages */
 function fixImgSrc(src) {
-  if (!src) return '/assets/images/hero-studio.png';
+  if (!src) return 'assets/images/hero-studio.png';
   let clean = src.trim();
   if (clean.startsWith('http://') || clean.startsWith('https://')) return clean;
+
   clean = clean.replace(/^(\/|\.\.\/)+/, '');
+
+  if (!clean.startsWith('assets/images/')) {
+    if (clean.startsWith('uploads/')) {
+      clean = 'assets/images/' + clean;
+    } else {
+      clean = 'assets/images/uploads/' + clean;
+    }
+  }
 
   const pathname = window.location.pathname;
   if (pathname.includes('/blog/posts/')) {
@@ -139,7 +150,7 @@ function fixImgSrc(src) {
   } else if (pathname.includes('/blog/') || pathname.endsWith('/blog')) {
     return '../' + clean;
   } else {
-    return '/' + clean;
+    return clean;
   }
 }
 
@@ -453,3 +464,135 @@ function initShopPage() {
 
   renderProducts();
 }
+
+/* 8. Interactive Pattern Tracker & Reading Utility Bar */
+function initPatternTracker() {
+  const roundItems = document.querySelectorAll('.post-body-content li.pattern-round-item');
+  const progressFill = document.querySelector('.pattern-progress-fill');
+  const progressText = document.querySelector('.pattern-progress-text');
+  const btnPrint = document.getElementById('btnPrintPattern');
+  const btnFontSmaller = document.getElementById('btnFontSmaller');
+  const btnFontLarger = document.getElementById('btnFontLarger');
+  const postBody = document.querySelector('.post-body-content');
+
+  // Font Size Adjuster
+  if (postBody && btnFontSmaller && btnFontLarger) {
+    let currentFontSize = 1.05; // rem
+    btnFontSmaller.addEventListener('click', () => {
+      if (currentFontSize > 0.85) {
+        currentFontSize -= 0.1;
+        postBody.style.fontSize = `${currentFontSize}rem`;
+      }
+    });
+    btnFontLarger.addEventListener('click', () => {
+      if (currentFontSize < 1.4) {
+        currentFontSize += 0.1;
+        postBody.style.fontSize = `${currentFontSize}rem`;
+      }
+    });
+  }
+
+  // Print Handler
+  if (btnPrint) {
+    btnPrint.addEventListener('click', () => {
+      window.print();
+    });
+  }
+
+  if (roundItems.length === 0) return;
+
+  const storageKey = 'pattern_progress_' + window.location.pathname.replace(/[^a-zA-Z0-9_-]/g, '');
+  let completedIndices = [];
+
+  try {
+    const saved = localStorage.getItem(storageKey);
+    if (saved) completedIndices = JSON.parse(saved);
+  } catch (e) {
+    completedIndices = [];
+  }
+
+  function updateProgressUI() {
+    const total = roundItems.length;
+    const completedCount = completedIndices.length;
+    const percentage = total > 0 ? Math.round((completedCount / total) * 100) : 0;
+
+    if (progressFill) progressFill.style.width = `${percentage}%`;
+    if (progressText) progressText.textContent = `${completedCount} of ${total} rounds (${percentage}%)`;
+  }
+
+  roundItems.forEach((item, index) => {
+    if (completedIndices.includes(index)) {
+      item.classList.add('completed');
+    }
+
+    item.addEventListener('click', (e) => {
+      if (item.classList.contains('completed')) {
+        item.classList.remove('completed');
+        completedIndices = completedIndices.filter(i => i !== index);
+      } else {
+        item.classList.add('completed');
+        if (!completedIndices.includes(index)) completedIndices.push(index);
+      }
+
+      try {
+        localStorage.setItem(storageKey, JSON.stringify(completedIndices));
+      } catch (err) {}
+
+      updateProgressUI();
+    });
+  });
+
+  updateProgressUI();
+}
+
+/* 9. Random Related Posts Generator for "You Might Also Love" section */
+function initRandomRelatedPosts() {
+  const relatedGrid = document.querySelector('.related-posts-section .grid');
+  if (!relatedGrid || !window.BLOG_POSTS || window.BLOG_POSTS.length <= 1) return;
+
+  // Determine current post ID/slug from URL or path
+  const currentPath = window.location.pathname;
+  let currentSlug = '';
+  const match = currentPath.match(/\/posts\/([^\/.]+)\.html/);
+  if (match) {
+    currentSlug = match[1];
+  } else {
+    const urlParams = new URLSearchParams(window.location.search);
+    currentSlug = urlParams.get('id') || '';
+  }
+
+  // Filter out current post
+  const availablePosts = window.BLOG_POSTS.filter(p => p.id !== currentSlug && p.slug !== currentSlug);
+
+  // Shuffle available posts randomly
+  const shuffled = [...availablePosts].sort(() => Math.random() - 0.5);
+  const randomTwo = shuffled.slice(0, 2);
+
+  // Render 2 random cards
+  relatedGrid.innerHTML = randomTwo.map(rel => `
+    <article class="card">
+      <div class="card-img-wrapper">
+        <a href="${fixPostUrl(rel.slug || rel.id)}">
+          <img src="${fixImgSrc(rel.thumbnail)}" alt="${rel.title} thumbnail image" loading="lazy">
+        </a>
+      </div>
+      <div class="card-body">
+        <div class="card-meta">
+          <span class="badge ${rel.categoryBadgeClass || 'badge-terracotta'}">${rel.category}</span>
+          <span>•</span>
+          <span>${rel.readTime}</span>
+        </div>
+        <h4 class="card-title">
+          <a href="${fixPostUrl(rel.slug || rel.id)}">${rel.title}</a>
+        </h4>
+        <p class="card-excerpt" style="font-size:0.875rem;">${rel.excerpt}</p>
+        <div class="card-footer">
+          <span style="font-size:0.8rem; color: var(--text-muted);">${rel.date}</span>
+          <a href="${fixPostUrl(rel.slug || rel.id)}" class="btn btn-outline btn-sm">Read Pattern ➔</a>
+        </div>
+      </div>
+    </article>
+  `).join('');
+}
+
+

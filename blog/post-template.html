@@ -99,11 +99,44 @@
                 <span>•</span>
                 <span>8 min read</span>
               </div>
-            </header>
-
-            <!-- Featured Image -->
+                    <!-- Featured Image -->
             <div class="post-featured-image" style="margin-bottom: var(--space-lg);">
               <img src="../assets/images/amigurumi-bear.png" alt="Free Cozy Teddy Bear Amigurumi Pattern plush bear preview photo" style="width:100%; max-height:480px; object-fit:cover;">
+            </div>
+
+            <!-- Pattern Quick Info Banner -->
+            <div class="pattern-quick-info">
+              <div class="pattern-info-item">
+                <span class="pattern-info-label">Skill Level</span>
+                <span class="pattern-info-value">Easy / Beginner</span>
+              </div>
+              <div class="pattern-info-item">
+                <span class="pattern-info-label">Hook Size</span>
+                <span class="pattern-info-value">3.5 mm (E-4)</span>
+              </div>
+              <div class="pattern-info-item">
+                <span class="pattern-info-label">Yarn Weight</span>
+                <span class="pattern-info-value">Worsted (Weight 4)</span>
+              </div>
+              <div class="pattern-info-item">
+                <span class="pattern-info-label">Est. Time</span>
+                <span class="pattern-info-value">2 – 3 Hours</span>
+              </div>
+            </div>
+
+            <!-- Pattern Reading Utility & Progress Toolbar -->
+            <div class="pattern-toolbar">
+              <div class="pattern-toolbar-group">
+                <button class="btn-pattern-action" id="btnPrintPattern">🖨️ Print Pattern</button>
+                <button class="btn-pattern-action" id="btnFontSmaller" title="Decrease font size">A-</button>
+                <button class="btn-pattern-action" id="btnFontLarger" title="Increase font size">A+</button>
+              </div>
+              <div class="pattern-progress-bar-wrapper">
+                <div class="pattern-progress-track">
+                  <div class="pattern-progress-fill"></div>
+                </div>
+                <span class="pattern-progress-text">0 of 0 rounds completed</span>
+              </div>
             </div>
 
             <!-- Article Body Content -->
@@ -132,17 +165,17 @@
 
               <h3>Head & Body Instructions</h3>
               <p>Worked from top down in continuous rounds. Do not join rounds unless specified.</p>
-              <ol>
-                <li><strong>Rnd 1:</strong> 6 sc in Magic Ring (6 sts)</li>
-                <li><strong>Rnd 2:</strong> Inc in each st around (12 sts)</li>
-                <li><strong>Rnd 3:</strong> [sc 1, inc] x 6 (18 sts)</li>
-                <li><strong>Rnd 4:</strong> [sc 2, inc] x 6 (24 sts)</li>
-                <li><strong>Rnd 5-9:</strong> sc in each st around (24 sts)</li>
-                <li><em>Insert safety eyes between Rnds 6 & 7, 5 sts apart. Stuff firmly!</em></li>
-                <li><strong>Rnd 10:</strong> [sc 2, dec] x 6 (18 sts)</li>
-                <li><strong>Rnd 11:</strong> [sc 1, dec] x 6 (12 sts)</li>
-                <li><strong>Rnd 12:</strong> Dec around (6 sts). Fasten off, leaving a tail to weave end shut.</li>
-              </ol>
+              <ul>
+                <li class="pattern-round-item"><div class="pattern-checkbox"></div><div class="pattern-round-text"><strong>Rnd 1:</strong> 6 sc in Magic Ring <span class="stitch-count-badge">6 sts</span></div></li>
+                <li class="pattern-round-item"><div class="pattern-checkbox"></div><div class="pattern-round-text"><strong>Rnd 2:</strong> Inc in each st around <span class="stitch-count-badge">12 sts</span></div></li>
+                <li class="pattern-round-item"><div class="pattern-checkbox"></div><div class="pattern-round-text"><strong>Rnd 3:</strong> [sc 1, inc] x 6 <span class="stitch-count-badge">18 sts</span></div></li>
+                <li class="pattern-round-item"><div class="pattern-checkbox"></div><div class="pattern-round-text"><strong>Rnd 4:</strong> [sc 2, inc] x 6 <span class="stitch-count-badge">24 sts</span></div></li>
+                <li class="pattern-round-item"><div class="pattern-checkbox"></div><div class="pattern-round-text"><strong>Rnd 5-9:</strong> sc in each st around <span class="stitch-count-badge">24 sts</span></div></li>
+                <li class="pattern-round-item"><div class="pattern-checkbox"></div><div class="pattern-round-text"><em>Insert safety eyes between Rnds 6 & 7, 5 sts apart. Stuff firmly!</em></div></li>
+                <li class="pattern-round-item"><div class="pattern-checkbox"></div><div class="pattern-round-text"><strong>Rnd 10:</strong> [sc 2, dec] x 6 <span class="stitch-count-badge">18 sts</span></div></li>
+                <li class="pattern-round-item"><div class="pattern-checkbox"></div><div class="pattern-round-text"><strong>Rnd 11:</strong> [sc 1, dec] x 6 <span class="stitch-count-badge">12 sts</span></div></li>
+                <li class="pattern-round-item"><div class="pattern-checkbox"></div><div class="pattern-round-text"><strong>Rnd 12:</strong> Dec around. Fasten off, leaving a tail to weave end shut. <span class="stitch-count-badge">6 sts</span></div></li>
+              </ul>
 
               <!-- Embedded "Related Pattern" Callout Box (Image + Description + Price + Etsy Link Button) -->
               <div class="etsy-callout">
