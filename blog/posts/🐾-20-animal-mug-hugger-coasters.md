@@ -1,7 +1,7 @@
 ---
 title: "🐾 20 Animal Mug Hugger Coasters "
 date: 2026-08-07
-thumbnail: /assets/images/copilot_20260626_133409.png
+thumbnail: /assets/images/amigurumi-bear.png
 category: Amigurumi
 excerpt: Thank you for crocheting along! I hope you enjoyed making these cute
   animal mug huggers
