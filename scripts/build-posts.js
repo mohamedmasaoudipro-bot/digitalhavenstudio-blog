@@ -375,9 +375,7 @@ function generatePostHtml(post, allPosts) {
             <h3 style="margin-bottom: var(--space-md); font-size: 1.4rem;">You Might Also Love</h3>
             <div class="grid grid-2">
               ${relatedPosts.map(rel => {
-                let relImg = rel.thumbnail || 'assets/images/hero-studio.png';
-                if (relImg.startsWith('/')) relImg = relImg.slice(1);
-                if (!relImg.startsWith('../')) relImg = '../../' + relImg;
+                const relImg = resolvePostImgPath(rel.rawThumbnail || rel.thumbnail);
                 return `
                 <article class="card">
                   <div class="card-img-wrapper">

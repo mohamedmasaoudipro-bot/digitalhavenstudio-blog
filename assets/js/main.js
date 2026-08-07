@@ -573,7 +573,7 @@ function initRandomRelatedPosts() {
     <article class="card">
       <div class="card-img-wrapper">
         <a href="${fixPostUrl(rel.slug || rel.id)}">
-          <img src="${fixImgSrc(rel.thumbnail)}" alt="${rel.title} thumbnail image" loading="lazy">
+          <img src="${fixImgSrc(rel.rawThumbnail || rel.thumbnail)}" alt="${rel.title} thumbnail image" loading="lazy">
         </a>
       </div>
       <div class="card-body">
