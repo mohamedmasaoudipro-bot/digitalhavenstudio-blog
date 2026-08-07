@@ -45,6 +45,9 @@ materials_list: >-
   Ch 3, sl st into 1st ch
 
   [Yo, pull up loop] ×3, yo through all
+related_pattern_name: 105+ Crochet Hair Accessory Patterns PDF | Scrunchies,
+  Bows, Flowers, Headbands (Digital Download)
+related_pattern_url: https://www.etsy.com/listing/4547791588/105-crochet-hair-accessory-patterns-pdf?sr_prefetch=1&pf_from=shop_home&ref=shop_home_active_3&pro=1&dd=1&logging_key=65f7cf0ea667d737473020dd89d8de8371621247%3A4547791588
 ---
 # Crochet Hair Accessories — 105+ Patterns
 
